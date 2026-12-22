@@ -1,0 +1,25 @@
+<svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="24" y1="24" x2="216" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF5FA2" stop-opacity="0.95"/>
+      <stop offset="0.55" stop-color="#787CFF" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#3CDCBF" stop-opacity="0.75"/>
+    </linearGradient>
+    <radialGradient id="shine" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(85 78) rotate(50) scale(140 140)">
+      <stop stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="1.4"/>
+    </filter>
+  </defs>
+
+  <rect x="18" y="18" width="204" height="204" rx="44" fill="url(#g1)"/>
+  <path d="M64 146c22 18 52 22 77 9 11-6 20-14 29-24" stroke="rgba(255,255,255,0.85)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" filter="url(#soft)"/>
+  <circle cx="84" cy="98" r="8" fill="rgba(255,255,255,0.92)"/>
+  <circle cx="144" cy="98" r="8" fill="rgba(255,255,255,0.92)"/>
+  <path d="M60 76c8-16 23-27 40-27 9 0 17 3 24 8 6-6 14-9 23-9 19 0 35 13 42 31" stroke="rgba(255,255,255,0.35)" stroke-width="10" stroke-linecap="round"/>
+  <rect x="18" y="18" width="204" height="204" rx="44" fill="url(#shine)" opacity="0.55"/>
+  <rect x="18.5" y="18.5" width="203" height="203" rx="43.5" stroke="rgba(0,0,0,0.12)"/>
+</svg>
+
