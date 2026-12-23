@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { Mail, MapPin, Rocket, ShieldCheck, Sparkles } from "lucide-react";
+import { Mail, MapPin, Rocket, ShieldCheck } from "lucide-react";
 import { Badge } from "@/components/badge";
 import { Card } from "@/components/card";
 import { DigitalTwinChat } from "@/components/digital-twin-chat";
@@ -27,10 +27,6 @@ function Hero() {
       <div className="grid items-center gap-10 lg:grid-cols-[1.3fr,0.7fr]">
         <div className="animate-enter">
           <div className="flex flex-wrap items-center gap-2">
-            <Badge>
-              <Sparkles className="mr-2 h-3.5 w-3.5" />
-              Enterprise meets cute
-            </Badge>
             <Badge className="bg-[linear-gradient(135deg,rgba(255,95,162,0.14),rgba(120,124,255,0.12))]">
               Open to AI engineering conversations
             </Badge>

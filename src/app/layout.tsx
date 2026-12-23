@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Shrishti Srivastava · Software Engineer",
     description:
-      "Enterprise meets cute: a polished portfolio with career journey, projects, and contact.",
+      "Portfolio of Shrishti Srivastava: career journey, projects, and contact.",
     type: "website",
   },
   robots: { index: true, follow: true },
